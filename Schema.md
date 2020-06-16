@@ -14,7 +14,7 @@
 * index at `session_token`
 * has many `boards`
 * has many `comments`
-* has many `board memberships`
+* has many `board_memberships`
 
 # Boards
 | Column Name | Data Type | Details                        |
@@ -22,11 +22,14 @@
 | id          | integer   | not null, primary key          |
 | title       | string    | not null                       |
 | owner_id    | integer   | not null, indexed, foreign key |
+| visibility  | boolean   | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
+* index on `owner_id`
 * belongs to `owner (user)`
 * has many `lists`
+* has many `board_members`
 
 # Board Membership (Join Table)
 | Column Name | Data Type | Details                        |
@@ -35,6 +38,8 @@
 | board_id    | integer   | not null, indexed, foreign key |
 | user_id     | integer   | not null, indexed, foreign key |
 
+* index on `board_id`
+* index on `user_id`
 * belongs to `board`
 * belongs to `user`
 
@@ -48,6 +53,7 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
+* index on `board_id`
 * belongs to `board`
 * has many `cards`
 
@@ -60,6 +66,7 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
+* index on `list_id`
 * belongs to `list`
 * has many `comments`
 * has many `labels`
@@ -75,6 +82,8 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
+* index on `user_id`
+* index on `card_id`
 * belongs to `user`
 * belongs to `card`
 
@@ -87,4 +96,5 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
+* index on `card_id`
 * belongs to `card`
