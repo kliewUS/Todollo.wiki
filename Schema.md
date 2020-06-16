@@ -1,4 +1,4 @@
-Users
+# Users
 | Column Name     | Data Type | Details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
@@ -9,7 +9,44 @@ Users
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-Boards
+* index at `username`
+* index at `email`
+* index at `session_token`
+* has many boards
+* has many comments
+* has many board memberships
+
+# Boards
+| Column Name | Data Type | Details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| title       | string    | not null                       |
+| owner_id    | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+* belongs to owner (user)
+* has many lists
+
+# Board Membership
+
+* belongs to board
+* belongs to user
+
+
+# Lists
+| Column Name | Data Type | Details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| title       | string    | not null                       |
+| board_id    | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+* belongs to board
+* has many cards
+
+# Cards
 | Column Name | Data Type | Details |
 |-------------|-----------|---------|
 |             |           |         |
@@ -18,7 +55,12 @@ Boards
 |             |           |         |
 |             |           |         |
 
-Lists
+* belongs to list
+* has many comments
+* has many labels
+* has one due date
+
+# Comments
 | Column Name | Data Type | Details |
 |-------------|-----------|---------|
 |             |           |         |
@@ -27,7 +69,10 @@ Lists
 |             |           |         |
 |             |           |         |
 
-Cards
+* belongs to user
+* belongs to card
+
+# Labels
 | Column Name | Data Type | Details |
 |-------------|-----------|---------|
 |             |           |         |
@@ -36,20 +81,4 @@ Cards
 |             |           |         |
 |             |           |         |
 
-Comments
-| Column Name | Data Type | Details |
-|-------------|-----------|---------|
-|             |           |         |
-|             |           |         |
-|             |           |         |
-|             |           |         |
-|             |           |         |
-
-Labels
-| Column Name | Data Type | Details |
-|-------------|-----------|---------|
-|             |           |         |
-|             |           |         |
-|             |           |         |
-|             |           |         |
-|             |           |         |
+* belongs to card
