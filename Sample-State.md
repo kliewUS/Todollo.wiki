@@ -102,19 +102,43 @@
      title: "backburner",
      card_id: 2,
     }
+    4 :{
+     id: 4,
+     title: "",
+     card_id: 2,
+    }
    }
  },
  users: {
-  id: 21,
-  id: 42
+    21 :{
+     id: 21,
+     username: "joeswanson",
+     email: "joeswanson@pie.org",
+     boardIds: [1,3],
+     boardMemberIds: [2],
+     commentIds: [1,4]
+    },
+    42 :{
+     id: 42,
+     username: "janedoe",
+     email: "janedoe@cheesecake.net",
+     boardIds: [2],
+     boardMemberIds: [1],
+     commentIds: [2,3]
+    }  
  },
  ui: {
   loading: true/false
  },
  errors: {
   login: ["Incorrect username/password"],
+  signUpForm: ["Password must be 8 characters long", "Username can't be empty", "Username is already taken",
+     "Email can't be empty", "Email is already taken"],
   boardForm: ["Board title can't be empty"],
-  boardAccess: ["You don't not have permission to view this board."]
+  boardAccess: ["You do not have permission to view this board."],
+  listForm: ["List title can't be empty"],
+  cardForm: ["Card title can't be empty"],
+  commentForm: ["Comment title can't be empty"] 
  },
  session: {currentUserId: 42}
 }
