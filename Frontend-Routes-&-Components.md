@@ -8,23 +8,28 @@ The following routes, defined in `App`, will render components after `NavBar`.
 
 * `/`
   * `Splash`
+
 * `/login`
   * `SessionForm`
+
 * `/signup`
   * `SessionForm`
+
 *  `/boards`
    * `BoardIndex`
      * `BoardIndexItem`
    * `BoardForm`
-*  `/boards/:boardId`
+
+*  `/boards/:id`
    * `BoardShow`
      * `ListIndex`
        * `ListIndexItem`
+         * `CardIndex`
+           * `CardIndexItem`
+         * `CardForm`
      * `ListForm`
 
-*  `/lists/:listId/cards`
-   * `CardIndex`
-     * `CardIndexItem`
+*  `/cards/:id`
+   * `CardShow`
        * `CommentIndex`
        * `CommentForm`  
-    * `CardForm`
