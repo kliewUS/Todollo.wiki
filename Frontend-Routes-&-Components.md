@@ -1,17 +1,30 @@
-# Frontend Routes
-* Root
-* User's Boards/Board Memberships
-* Board/Lists
-* Card
+Our components are organized in this order.
+* `Root`
+  * `App`
+    * `NavBar`
+    * (Main component goes here)
 
-`/`
+The following routes, defined in `App`, will render components after `NavBar`.
 
-`/login`
+* `/`
+  * `Splash`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+*  `/boards`
+   * `BoardIndex`
+     * `BoardIndexItem`
+   * `BoardForm`
+*  `/boards/:boardId`
+   * `BoardShow`
+     * `ListIndex`
+       * `ListIndexItem`
+     * `ListForm`
 
-`/signup`
-
-`/:id/boards`
-
-`/:boardId`
-
-`/:boardId/:ListId/:cardId`
+*  `/lists/:listId/cards`
+   * `CardIndex`
+     * `CardIndexItem`
+       * `CommentIndex`
+       * `CommentForm`  
+    * `CardForm`
