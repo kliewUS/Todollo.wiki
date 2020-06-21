@@ -113,7 +113,6 @@
     21 :{
      id: 21,
      username: "joeswanson",
-     email: "joeswanson@pie.org",
      boardIds: [1,3],
      boardMemberIds: [2],
      commentIds: [1,4]
@@ -121,7 +120,6 @@
     42 :{
      id: 42,
      username: "janedoe",
-     email: "janedoe@cheesecake.net",
      boardIds: [2],
      boardMemberIds: [1],
      commentIds: [2,3]
