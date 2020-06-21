@@ -130,8 +130,7 @@
  },
  errors: {
   login: ["Incorrect username/password"],
-  signUpForm: ["Password must be 8 characters long", "Username can't be empty", "Username is already taken",
-     "Email can't be empty", "Email is already taken"],
+  signUpForm: ["Password must be 8 characters long", "Username can't be empty", "Username is already taken"],
   boardForm: ["Board title can't be empty"],
   boardAccess: ["You do not have permission to view this board."],
   listForm: ["List title can't be empty"],
