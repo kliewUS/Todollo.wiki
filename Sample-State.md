@@ -129,13 +129,12 @@
   loading: true/false
  },
  errors: {
-  login: ["Incorrect username/password"],
-  signUpForm: ["Password must be 8 characters long", "Username can't be empty", "Username is already taken"],
-  boardForm: ["Board title can't be empty"],
-  boardAccess: ["You do not have permission to view this board."],
-  listForm: ["List title can't be empty"],
-  cardForm: ["Card title can't be empty"],
-  commentForm: ["Comment title can't be empty"] 
+  sessionErrors: ["Incorrect username/password", "Password must be 8 characters long", "Username can't be empty", "Username is already taken"],
+  boardFormErrors: ["Board title can't be empty"],
+  boardAccessErrors: ["You do not have permission to view this board."],
+  listFormErrors: ["List title can't be empty"],
+  cardFormErrors: ["Card title can't be empty"],
+  commentFormErrors: ["Comment title can't be empty"] 
  },
  session: {currentUserId: 42}
 }
