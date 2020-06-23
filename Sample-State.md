@@ -107,23 +107,17 @@
      title: "",
      card_id: 2,
     }
-   }
- },
- users: {
+   },
+   users: {
     21 :{
      id: 21,
-     username: "joeswanson",
-     boardIds: [1,3],
-     boardMemberIds: [2],
-     commentIds: [1,4]
+     username: "joeswanson"
     },
     42 :{
      id: 42,
-     username: "janedoe",
-     boardIds: [2],
-     boardMemberIds: [1],
-     commentIds: [2,3]
-    }  
+     username: "janedoe"
+    }
+   }
  },
  ui: {
   loading: true/false
