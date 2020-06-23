@@ -22,25 +22,25 @@
 ## `lists`
 
 * `GET` `/api/boards/:board_id/lists` - Getting all the board's lists
-* `GET` `/api/boards/:board_id/lists/:id` - Get a specific list on the board.
+* `GET` `/api/lists/:id` - Get a specific list on the board.
 * `POST` `/api/boards/:board_id/lists` - Making a new list.
-* `PATCH` `/api/boards/:board_id/lists/:id` - Updating a list.
-* `DELETE` `/api/boards/:board_id/lists/:id` - Deleting a list.
+* `PATCH` `/api/lists/:id` - Updating a list.
+* `DELETE` `/api/lists/:id` - Deleting a list.
 
 ## `cards`
 
 * `GET` `/api/lists/:list_id/cards` - Getting all the list's cards.
-* `GET` `/api/lists/:list_id/cards/:id` - Get a specific card on a list.
+* `GET` `/api/cards/:id` - Get a specific card on a list.
 * `POST` `/api/lists/:list_id/cards` - Making a new card.
-* `PATCH` `/api/lists/:list_id/cards/:id` - Updating a card.
-* `DELETE` `/api/lists/:list_id/cards/:id` - Deleting a card.
+* `PATCH` `/api/cards/:id` - Updating a card.
+* `DELETE` `/api/cards/:id` - Deleting a card.
 
 ## `comments`
 
-* `POST` `/api/cards/:card_id/:id` - Making a new comment.
+* `POST` `/api/comments/:id` - Making a new comment.
 * `DELETE` `/api/comments/:id` - Deleting a comment.
 
 ## `labels`
 
-* `POST` `/api/:card_id/:id` - Making a new label.
+* `POST` `/api/labels/:id` - Making a new label.
 * `DELETE` `/api/labels/:id` - Deleting a label.
