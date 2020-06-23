@@ -20,7 +20,7 @@
 | id          | integer   | not null, primary key          |
 | title       | string    | not null                       |
 | owner_id    | integer   | not null, indexed, foreign key |
-| visibility  | boolean   | not null                       |
+| visibility  | boolean   | not null, default: true        |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
@@ -60,6 +60,7 @@
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | title       | string    | not null                       |
+| description | string    |                                |
 | list_id     | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
@@ -90,9 +91,19 @@
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | title       | string    |                                |
-| card_id     | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
+* has many `cards`
+
+## `card_labels`
+| Column Name | Data Type | Details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| card_id     | integer   | not null, indexed, foreign key |
+| label_id    | integer   | not null, indexed, foreign key |
+
 * index on `card_id`
+* index on `label_id`
 * belongs to `card`
+* belongs to `label`
