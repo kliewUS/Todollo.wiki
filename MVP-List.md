@@ -18,10 +18,12 @@ Todollo is a task management site that allows users to create boards, lists, and
 * User can create/update/delete cards
 
 ### 5. **Comments (6/30/20, 1 day)**
-* User can post comments on cards
+* User can post comments on cards.
 * User can delete comments that they made.
 
 ### 6. **Labels (7/1/20, 1 day)**
+* Labels can be used to mark down on cards regarding on status or current progress on a card for example.
 * User can post/delete labels on cards
+* User can post titles in the labels.
 
 ### 7. **Production README (7/2/20, 0.5 day)**
