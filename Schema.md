@@ -1,4 +1,4 @@
-# Users
+# `users`
 | Column Name     | Data Type | Details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
@@ -14,7 +14,7 @@
 * has many `comments`
 * has many `board_memberships`
 
-# Boards
+# `boards`
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -29,7 +29,7 @@
 * has many `lists`
 * has many `board_members`
 
-# Board Membership (Join Table)
+# `board_memberships`
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -42,7 +42,7 @@
 * belongs to `user`
 
 
-# Lists
+# `lists`
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -55,7 +55,7 @@
 * belongs to `board`
 * has many `cards`
 
-# Cards
+# `cards`
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -70,7 +70,7 @@
 * has many `labels`
 * has one `due_date`
 
-# Comments
+# `comments`
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -85,7 +85,7 @@
 * belongs to `user`
 * belongs to `card`
 
-# Labels
+# `labels`
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
