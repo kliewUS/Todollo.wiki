@@ -59,6 +59,11 @@
      title: "Test Card 3",
      listId: 2,
     }
+    4 :{
+     id: 4,
+     title: "Test Card 4",
+     listId: 2,
+    }
    },
    comments: {
     1 :{
@@ -102,6 +107,50 @@
     4 :{
      id: 4,
      title: ""
+    }
+   },
+   boardMemberships: {
+    1 :{
+     id: 1,
+     boardId: 2,
+     userId: 42
+    },
+    2 :{
+     id: 2,
+     boardId: 3,
+     userId: 21
+    },
+    3 :{
+     id: 3,
+     boardId: 1,
+     userId: 21
+    },
+    4 :{
+     id: 4,
+     boardId: 3,
+     userId: 42
+    }
+   },
+   cardLabels: {
+    1 :{
+     id: 1,
+     cardId: 2,
+     labelId: 3
+    },
+    2 :{
+     id: 2,
+     cardId: 2,
+     labelId: 3
+    },
+    3 :{
+     id: 3,
+     cardId: 1,
+     labelId: 4
+    },
+    4 :{
+     id: 4,
+     cardId: 3,
+     labelId: 1
     }
    },
    users: {
