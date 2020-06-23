@@ -1,5 +1,7 @@
 Welcome to the Todollo wiki!
 
+[Live Demo (Placeholder)](https://github.com/kliewUS/Todollo/wiki/Home/)
+
 # Todollo Design Documents
 
 * [MVP List](https://github.com/kliewUS/Todollo/wiki/MVP-List)
