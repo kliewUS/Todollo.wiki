@@ -34,4 +34,5 @@
 ## `comments`
 
 * `POST` `/api/comments/:id` - Making a new comment.
+* `PATCH` `/api/comments/:id` - Editing a comment.
 * `DELETE` `/api/comments/:id` - Deleting a comment.
