@@ -13,25 +13,25 @@
 
 ## `boards`
 
-* `GET` `/api/:user_id/boards` - Getting all the user's boards.
-* `GET` `/api/:user_id/boards/:id` - Get a specific user's board.
-* `POST` `/api/:user_id/boards` - Making a new board.
-* `PATCH` `/api/:user_id/boards/:id` - Updating a board.
-* `DELETE` `/api/:user_id/boards/:id` - Deleting a board.
+* `GET` `/api/users/:user_id/boards` - Getting all the user's boards.
+* `GET` `/api/boards/:id` - Shows a specific board from a user's boards.
+* `POST` `/api/boards` - Making a new board.
+* `PATCH` `/api/boards/:id` - Updating a board.
+* `DELETE` `/api/boards/:id` - Deleting a board.
 
 ## `lists`
 
 * `GET` `/api/boards/:board_id/lists` - Getting all the board's lists
-* `GET` `/api/lists/:id` - Get a specific list on the board.
-* `POST` `/api/boards/:board_id/lists` - Making a new list.
+* `GET` `/api/lists/:id` - Show a specific list on the board.
+* `POST` `/api/lists` - Making a new list.
 * `PATCH` `/api/lists/:id` - Updating a list.
 * `DELETE` `/api/lists/:id` - Deleting a list.
 
 ## `cards`
 
 * `GET` `/api/lists/:list_id/cards` - Getting all the list's cards.
-* `GET` `/api/cards/:id` - Get a specific card on a list.
-* `POST` `/api/lists/:list_id/cards` - Making a new card.
+* `GET` `/api/cards/:id` - Show a specific card on a list.
+* `POST` `/api/cards` - Making a new card.
 * `PATCH` `/api/cards/:id` - Updating a card.
 * `DELETE` `/api/cards/:id` - Deleting a card.
 
