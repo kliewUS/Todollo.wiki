@@ -87,12 +87,12 @@
 * belongs to `card`
 
 ## `labels`
-| Column Name | Data Type | Details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| title       | string    |                                |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
+| Column Name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| name        | string    |                       |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 
 * has many `cards`
 
