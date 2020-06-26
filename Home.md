@@ -1,6 +1,6 @@
 Welcome to the Todollo wiki!
 
-[Live Demo (Placeholder)](https://github.com/kliewUS/Todollo/wiki/Home/)
+[Live Demo](https://todollo.herokuapp.com/#/)
 
 # Todollo Design Documents
 
